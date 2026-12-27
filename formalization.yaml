@@ -1,0 +1,635 @@
+{
+  "version": "v0.4",
+  "project": {
+    "name": "Pair Superfluidity against Static Repulsion in a Difference-Density Ohmic Bath",
+    "description": "We formally prove that two identical bosonic species with purely single-particle hopping coupled locally to a difference-density Ohmic bath exhibit exact winding Gram positivity and positive superfluid drag, exact continuum-bath two-particle binding and finite-density hard-core pairing, and three-dimensional pair off-diagonal long-range order together with two-dimensional algebraic pair superfluidity, even when the bath-relaxed interspecies contact cost U_ad is strictly positive (in the retarded window U_bare < 0 < U_ad with zero bare pair hopping). The twenty-eight comparison targets in Ohmic.Results cover four connected layers: (1) Driven oscillator trace and continuum influence functional (oscillator, continuum, oscillator_weight): for any bounded measurable drive r on [0,1] and a > 0, the number-basis evolution ODE admits a unique bounded-column solution whose diagonal sum equals exp(-(a/2) action(a,r))/(1 - exp(-a)) with weighted nuclear summability at every t in (0,1]; integrating log((1 - exp(-beta*omega)) sum_n A_omega(1)_{n,n}) against any finite positive-frequency reorganization measure rho yields the exact two-time retarded influence action for both differential (s = n_up - n_down) and common (s = n_up + n_down) site baths with zero action on static histories. (2) Finite-graph winding Gram inequalities, strict drag, particle-hole counterwinding, and thermal binding (paths_criterion, differential, twisted_trace, all_twists, winding_response, small_repulsion, counterwinding, matched, thermal_binding): on any finite graph with local occupation cap M, equal particle number N per species, real (possibly signed) hopping t, and finite reorganization measures rho_j, reachability of a winding number w is equivalent to existence of a legal closed finite hop word; for a differential bath at U_ad <= 0, every finite principal winding submatrix is positive semidefinite (and positive definite iff all its indices are reachable when every site has rho_j(R) > 0); for real symmetric t, antisymmetric cut increments a, and N <= M|V|, the twisted partition function Z(theta,phi) is real and strictly positive at all angles for both baths and arbitrary real U_ad with an explicit static lower bound, obeys free-energy and Cauchy-Schwarz inequalities, and has nonnegative (strictly positive when active and a nonzero winding is reachable) superfluid drag, which persists into a right neighborhood of positive U_ad > 0 at fixed finite volume; at hard-core half filling (M = 1, |V| = 2N) in a common bath with U_ad >= 0 and complementary potentials W(1 - n) = U(n) + c_0 (no bipartiteness needed), particle-hole conjugation maps M^com_{w,-v}(U_ad) = exp(-beta(U_ad N + c_0)) M^diff_{w,v}(-U_ad), reversing the drag sign; thermal partition sums satisfy Z_1(N)^2 <= Z_2(N,N;0) (strict when active and moving) and Z_2(N,P;u) <= Z_1(N) Z_1(P) whenever t >= 0 and u >= 2 rho_j(R) (nonnegative bare interaction). (3) Bosonic Fock form core, self-adjoint Friedrichs Hamiltonians, reflection bounds, exact continuum-bath binding, finite-hopping certificates, and canonical hard-core pairing (boson_core, hamiltonians, signed_spectrum, spectral_bounds, two_particle, pair_contact, square_pairs, laplace_moments, finite_hopping, certificates, canonical, quarter_filling, balanced, closed_canonical): real coherent packets are dense in the symmetric bosonic form norm and yield self-adjoint real Friedrichs Hamiltonians whose spectral bottoms equal the coherent Rayleigh infima; for arbitrary real symmetric J and general reservoir b without infrared cutoff, reflection positivity gives 0 <= Delta(0) and unit-Lipschitz slope bounds -1 <= (Delta(v) - Delta(u))/(v - u) <= 0, while nonnegative off-diagonal J and nonnegative separate sources with 2 int r_i r_j dmu <= u delta_{ij} preclude binding (Delta(u) <= 0); for unit-cutoff Ohmic baths with p = 2 alpha_- > 1, A = t^2/(2p - 1), and U_ad = uA, uniformly over all finite simple z-regular graphs (|V| >= 2), Delta(uA)/A -> max(2z - u, 0) as t -> 0+, with closed-domain contact probability tending to 1 for u < 2z and 0 for u > 2z, explicit non-asymptotic finite-t lower bounds via Laplace inverse moments, and rational square-torus certificates Delta/A >= 2.02598 at (p,t,u) = (2, 10^-5, 4) and >= 1.50705 at (4, 10^-3, 2) for all L >= 3; in the separate canonical two-species hard-core model on square tori L >= 3, the ground-state energy per particle matches A lambda_min(uD - sum_s Pi_s B^2 Pi_s) up to epsilon A(N_up + N_down) uniformly in L and (N_up, N_down), giving closed-domain asymptotic pair fraction >= 1 - 16(k-1)/[(L^2-1)(8-u)] for 0 <= u < 8 (hence >= (4-u)/(8-u) at quarter filling k = L^2/4 per species for 0 <= u < 4), saturation to 1 for 0 <= u < sqrt(10) - 3 at every balanced filling 1 <= k <= L^2 (even L >= 4), and dissociation to 0 for u > 8 (2k <= L^2). (4) Grand canonical single-well pair superfluidity and high-temperature disorder (high_temperature, pair_superfluid): in a single-well grand canonical model with cap nu >= nu_0 >= 2, unique integer minimum at (nu - 1, nu - 1), zero bare pair hopping, and strictly positive U_ad <= U_* (nu_0/nu)^2 (so U_bare = U_ad - 4 alpha_- omega_c < 0 < U_ad), held fixed while varying inverse temperature beta and torus side L = n + 4 >= 4 in both d = 2 and d = 3, there exist 0 < T < 1 < B such that for all beta in [1, B]: in 3D, normalized pair correlations satisfy G_2(x,y) >= 1/2 for all x != y; in 2D, a(1 + R)^{-eta} <= G_2(x,y) <= (1 + R)^{-r} with a > 499/1000, 0 < eta < 1/2048, r > 0, diverging off-diagonal row sum, and vanishing off-diagonal volume average; in both dimensions, single-particle correlations decay as 0 <= G_{1,sigma}(x,y) <= 2^{-D}, exact finite-box Peierls curvatures satisfy beta Upsilon_+ in [b, C] with b > 133/100, and counterflow stiffness beta Upsilon_- -> 0 with Pr(W_- != 0) <= L^d 2^{-(L-1)}; and for the same fixed Hamiltonian at high temperatures beta in (0, T], both pair and single-particle correlations decay as <= 4 * 2^{-D} and both stiffnesses vanish as L -> infinity. All twenty-eight targets are proved in Lean 4.36.0 using only Lean's three standard axioms and verified by both Lean's default kernel and con-ron.",
+    "authors": [
+      {
+        "name": "Kou Misaki",
+        "github": "takkyu2",
+        "orcid": "0009-0002-7439-7066"
+      }
+    ],
+    "responsible_maintainers": [
+      {
+        "name": "Kou Misaki",
+        "github": "takkyu2",
+        "orcid": "0009-0002-7439-7066"
+      }
+    ],
+    "license": "Apache-2.0"
+  },
+  "repository": {
+    "role": "substantive-development"
+  },
+  "sources": [
+    {
+      "title": "Berezinskii–Kosterlitz–Thouless Transitions in the Two-Dimensional Quantum XY and Bose–Hubbard Models",
+      "authors": [
+        {
+          "name": "Kou Misaki",
+          "github": "takkyu2",
+          "orcid": "0009-0002-7439-7066"
+        }
+      ],
+      "type": "paper",
+      "relationship": "adapts",
+      "id": "https://doi.org/10.5281/zenodo.25569339",
+      "location": "Companion Lean 4 formalization quantum-bkt-lean (Zenodo 10.5281/zenodo.25569339, 2026)",
+      "note": "Companion Apache-2.0 formalization of quantum XY and single-component Bose–Hubbard BKT transitions. Reused verbatim from quantum-bkt-lean (commit df28ba81f88ecdfb5dec920e24060fa5fd73487a) are the 63 QXY/ modules forming the transitive closure of QXY/ChannelSource.lean (two-dimensional integer-current translation estimates and semiconvex bond-weight calculus; no XY phase-transition theorem is imported). In addition, Ohmic/Cycle.lean adapts QXY/CycleTrace.lean, QXY/Twin.lean, QXY/Slots.lean, and QXY/ExtraSlot.lean to a general commutative semiring of coefficients, and scripts/Interface.lean adapts the verification harness. All remaining 547 Ohmic/ modules, Challenge.lean, and Solution.lean are original to this submission, proving from first principles: (1) driven harmonic-oscillator trace uniqueness and continuum influence functionals (Ohmic.Results.oscillator, continuum, oscillator_weight); (2) finite-graph winding Gram positivity, signed-hopping twisted-trace positivity, strict positive drag, small-repulsion persistence, hard-core half-filling common-bath particle-hole counterwinding without bipartiteness, and finite-temperature binding/non-binding bounds (paths_criterion, differential, twisted_trace, all_twists, winding_response, small_repulsion, counterwinding, matched, thermal_binding); (3) real symmetric bosonic Fock form core, self-adjoint Friedrichs Hamiltonians, general-reservoir reflection positivity and non-binding boundary, uniform z-regular continuum-bath two-particle binding asymptotics, Laplace inverse-moment bounds, non-asymptotic rational certificates, and volume- and density-uniform canonical hard-core many-body pairing and saturation below sqrt(10) - 3 (boson_core, hamiltonians, signed_spectrum, spectral_bounds, two_particle, pair_contact, square_pairs, laplace_moments, finite_hopping, certificates, canonical, quarter_filling, balanced, closed_canonical); and (4) fixed-Hamiltonian grand canonical 3D pair ODLRO, 2D algebraic pair superfluidity, positive common stiffness, exponential single-particle decay, vanishing counterflow stiffness, and high-temperature exponential disorder with positive relaxed repulsion U_ad > 0 and zero bare pair hopping (high_temperature, pair_superfluid)."
+    },
+    {
+      "title": "The theory of a general quantum system interacting with a linear dissipative system",
+      "authors": [
+        {
+          "name": "R. P. Feynman"
+        },
+        {
+          "name": "F. L. Vernon, Jr."
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1016/0003-4916(63)90068-X",
+      "location": "Annals of Physics 24, 118–173 (1963)",
+      "note": "Foundational influence-functional formulation of a quantum system coupled to a linear bath of harmonic oscillators. All oscillator evolutions and retarded actions here are proved directly in Lean."
+    },
+    {
+      "title": "Quantum tunnelling in a dissipative system",
+      "authors": [
+        {
+          "name": "A. O. Caldeira"
+        },
+        {
+          "name": "A. J. Leggett"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1016/0003-4916(83)90202-6",
+      "location": "Annals of Physics 149, 374–456 (1983)",
+      "note": "Foundational formulation of Ohmic dissipation and the compensating counterterm separating instantaneous and relaxed potentials. No theorem from this paper is assumed."
+    },
+    {
+      "title": "Dynamics of the dissipative two-state system",
+      "authors": [
+        {
+          "name": "A. J. Leggett"
+        },
+        {
+          "name": "S. Chakravarty"
+        },
+        {
+          "name": "A. T. Dorsey"
+        },
+        {
+          "name": "M. P. A. Fisher"
+        },
+        {
+          "name": "A. Garg"
+        },
+        {
+          "name": "W. Zwerger"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/RevModPhys.59.1",
+      "location": "Reviews of Modern Physics 59, 1–85 (1987)",
+      "note": "Standard review of the Ohmic spectral density and localization/polaron regimes for dissipative quantum systems. No theorem from this paper is assumed."
+    },
+    {
+      "title": "Helicity Modulus, Superfluidity, and Scaling in Isotropic Systems",
+      "authors": [
+        {
+          "name": "Michael E. Fisher"
+        },
+        {
+          "name": "Michael N. Barber"
+        },
+        {
+          "name": "David Jasnow"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevA.8.1111",
+      "location": "Physical Review A 8, 1111–1124 (1973)",
+      "note": "Definition of superfluid stiffness via boundary phase twists. No theorem from this paper is assumed."
+    },
+    {
+      "title": "The Kosterlitz–Thouless Transition in Two-Dimensional Abelian Spin Systems and the Coulomb Gas",
+      "authors": [
+        {
+          "name": "Jürg Fröhlich"
+        },
+        {
+          "name": "Thomas Spencer"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1007/BF01208273",
+      "location": "Communications in Mathematical Physics 81, 527–602 (1981)",
+      "note": "Landmark proof of algebraic order in two-dimensional Abelian lattice models. No theorem from this paper is assumed."
+    },
+    {
+      "title": "Path-integral computation of superfluid densities",
+      "authors": [
+        {
+          "name": "E. L. Pollock"
+        },
+        {
+          "name": "D. M. Ceperley"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevB.36.8343",
+      "location": "Physical Review B 36, 8343–8352 (1987)",
+      "note": "Winding-number variance representation of equilibrium superfluid stiffness. Here the exact finite-box curvature identities are proved directly in Lean."
+    },
+    {
+      "title": "Ground state of a general electron-phonon Hamiltonian is a spin singlet",
+      "authors": [
+        {
+          "name": "J. K. Freericks"
+        },
+        {
+          "name": "Elliott H. Lieb"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevB.51.2812",
+      "location": "Physical Review B 51, 2812–2821 (1995)",
+      "note": "Background on reflection-positivity and bosonic bath-mediated pairing / spin-singlet structure in lattice models. No theorem from this paper is assumed."
+    },
+    {
+      "title": "Counterflow Superfluidity of Two-Species Ultracold Atoms in a Commensurate Optical Lattice",
+      "authors": [
+        {
+          "name": "A. B. Kuklov"
+        },
+        {
+          "name": "B. V. Svistunov"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevLett.90.100401",
+      "location": "Physical Review Letters 90, 100401 (2003)",
+      "note": "Foundational physical proposal of paired and counterflow superfluid phases in two-component lattice bosons. No theorem from this paper is assumed."
+    },
+    {
+      "title": "Commensurate Two-Component Bosons in an Optical Lattice: Ground State Phase Diagram",
+      "authors": [
+        {
+          "name": "Anatoly Kuklov"
+        },
+        {
+          "name": "Nikolay Prokof'ev"
+        },
+        {
+          "name": "Boris Svistunov"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevLett.92.050402",
+      "location": "Physical Review Letters 92, 050402 (2004)",
+      "note": "Physical phase diagram of paired superfluidity and counterflow superfluidity in two-component lattice bosons. No theorem from this paper is assumed."
+    },
+    {
+      "title": "Nondissipative drag of superflow in a two-component Bose gas",
+      "authors": [
+        {
+          "name": "D. V. Fil"
+        },
+        {
+          "name": "S. I. Shevchenko"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevA.72.013616",
+      "location": "Physical Review A 72, 013616 (2005)",
+      "note": "Background on nondissipative Andreev–Bashkin superfluid drag between two bosonic species. No theorem from this paper is assumed."
+    }
+  ],
+  "related_formalizations": [
+    {
+      "id": "https://github.com/takkyu2/quantum-bkt-lean/tree/df28ba81f88ecdfb5dec920e24060fa5fd73487a",
+      "relationship": "adapts",
+      "note": "Upstream Apache-2.0 companion formalization (Zenodo Concept DOI https://doi.org/10.5281/zenodo.25569339). The 63 QXY/ modules in this repository are byte-for-byte identical copies of QXY/ChannelSource.lean and its transitive local dependencies from that commit; Ohmic/Cycle.lean adapts QXY/CycleTrace.lean, QXY/Twin.lean, QXY/Slots.lean, and QXY/ExtraSlot.lean to an arbitrary commutative semiring; and scripts/Interface.lean adapts the verification harness. No quantum XY phase-transition theorem is imported, and all remaining 547 Ohmic/ modules, Challenge.lean, and Solution.lean are new."
+    }
+  ],
+  "classification": {
+    "arxiv": [
+      "math-ph",
+      "cond-mat.stat-mech"
+    ],
+    "msc2020": [
+      "82B20",
+      "82B26",
+      "82B10"
+    ]
+  },
+  "automation": {
+    "methods": [
+      {
+        "method": "agent",
+        "framework": "OpenAI Codex",
+        "tool_setup": "OpenAI Codex with Lean 4.36.0 and Mathlib v4.36.0. The agent designed and implemented the formal proofs, verification scripts, and documentation.",
+        "prompting_notes": "The author specified the microscopic two-species Ohmic-bath lattice models, the winding Gram / drag / particle-hole counterwinding targets, the continuum-bath two-particle binding and canonical hard-core pairing targets, the grand canonical 3D pair ODLRO / 2D algebraic pair superfluidity / high-temperature disorder targets, and verification constraints (zero sorryAx in proofs, three standard axioms only, and dual-kernel verification with Lean and con-ron)."
+      }
+    ]
+  },
+  "status": {
+    "scope": "All twenty-eight comparison targets listed in comparator.json (in Solution.lean) and their complete 612-module proof dependency closure (Solution.lean, 63 QXY/ modules, and 548 Ohmic/ modules) contain zero sorry placeholders and depend solely on Lean's three standard axioms. Challenge.lean states the 28 independent targets using one `by sorry` placeholder per comparison target (consistent with PalomarSubmission/docs/comparator-declaration-closure.md lines 36–43) while all 500 model declarations in Challenge.lean are complete and sorry-free; Solution.lean never imports Challenge.lean.",
+    "sorry_count": 0,
+    "sorry_in_definitions": 0,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "main_results": [
+      {
+        "declaration": "Ohmic.Results.oscillator",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Ohmic.Results.continuum",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Ohmic.Results.oscillator_weight",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Ohmic.Results.paths_criterion",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Ohmic.Results.differential",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Ohmic.Results.twisted_trace",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Ohmic.Results.all_twists",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Ohmic.Results.winding_response",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Ohmic.Results.small_repulsion",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Ohmic.Results.counterwinding",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Ohmic.Results.matched",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Ohmic.Results.thermal_binding",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Ohmic.Results.boson_core",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Ohmic.Results.hamiltonians",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Ohmic.Results.signed_spectrum",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Ohmic.Results.spectral_bounds",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Ohmic.Results.two_particle",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Ohmic.Results.pair_contact",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Ohmic.Results.square_pairs",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Ohmic.Results.laplace_moments",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Ohmic.Results.finite_hopping",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Ohmic.Results.certificates",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Ohmic.Results.canonical",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Ohmic.Results.quarter_filling",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Ohmic.Results.balanced",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Ohmic.Results.closed_canonical",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Ohmic.Results.high_temperature",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Ohmic.Results.pair_superfluid",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      }
+    ]
+  },
+  "fidelity": {
+    "divergences": "Three distinct microscopic ensembles are formalized and kept explicitly separate: (a) finite-graph canonical labeled worldlines with local occupation cap M and arbitrary finite reorganization measures rho_j (oscillator through thermal_binding); (b) zero-temperature bosonic Fock variational forms and self-adjoint real Friedrichs operators for one particle, two particles, and canonical species-wise hard-core many-body sectors on finite graphs with unit-cutoff Ohmic baths (boson_core through closed_canonical); and (c) grand canonical finite-cap single-well tori of side L = n + 4 >= 4 in 2D and 3D (high_temperature, pair_superfluid). Totalization and convention notes: (1) Bath.kernel a s t divides by the integral Bath.norm a so it remains total at a <= 0, whereas continuum and oscillator_weight explicitly assume beta > 0 and omega > 0 a.e. under rho (and prove omega > 0 a.e. for Bath.ohmic alpha w). (2) Ohmic.state clamps raw occupations into [0, M] via min (raw x s j).toNat M, while legal enforces raw x (time x i) j in [0, M] and raw x 1 j = start j so clamping never alters legal worldlines; Ohmic.signal uses negative second time only as an internal flag for instantaneous sampling (outside the support (0,1)^2 of Bath.mix). (3) Ohmic.Fourier.Z is defined as the real cosine series sum' cos(theta w_1 + phi w_2) K_{w_1,w_2}, and logSlope / drag use Lean's totalized deriv; twisted_trace proves exact agreement with the complex exponential Fourier series under symmetric t and antisymmetric a, all_twists proves strict positivity Z(theta,phi) > 0 and genuine HasDerivAt of logSlope at 0 for N <= M|V|, and small_repulsion proves persistence of Z(0,0) > 0 and drag > 0 into a right neighborhood v in (0, v_*) without requiring symmetric t or antisymmetric a (because Z is already the real cosine sum), with continuation radius v_* allowed to depend on the fixed finite-volume parameters. (4) In Ohmic.Fock.medium, setting omega(j, x) = 1 for x <= 0 is a measure-zero representative choice rather than an infrared cutoff, since spectrum = Bath.ohmic (1/2) 1 is supported on (0, infinity); in cutoff units omega_c = 1, p = 2 alpha_- and the instantaneous contact coefficient is U_bare = U_ad - 2p (= U_ad - 4 alpha_- omega_c in physical units). (5) Net.bottom, Net.effectiveEdge, and Spin.bottom use Mathlib's totalized sInf; hamiltonians and signed_spectrum prove these equal IsLeast (realSpectrum A) for self-adjoint real Friedrichs operators on real Hilbert spaces (neither complexified unitary equivalence nor ground-state eigenvector attainment is claimed), and contactWindow quantifies over the closure closedData of (size, energy, penalty) triples covering every state in the closed form domain. (6) Laplace.R, inverseMoment, and inverseSquare are Bochner integrals over (0, infinity), with integrability and d -> 0+ limits explicitly proved in laplace_moments. (7) Hard.quarter L = L^2 / 4 uses natural-number division, so quarter_filling and closed_canonical assume Even L and 4 <= L (giving 4 * quarter L = L^2, i.e., quarter filling per species and total density 1/2); sqrt(10) - 3 is a sufficient saturation threshold, and no superfluidity or phase-separation claim is made for the canonical hard-core model. (8) In Ohmic.Phase.Clock.Dyson.Micro, singleCorr and pairCorr divide by nu and nu^2 and are physical at distinct sites x != y (coincident x = y yields dip x x = 0 and trivial ratio 1, explicitly excluded from planeRow and offMean); Micro.modulus defines beta Upsilon_{pm,L} = L^{2-d} <W_pm^2> with W_pm = W_up +- W_down (no factor 1/2), and Micro.twist explicitly proves genuine HasDerivAt first and second derivatives of -log(realZ) at 0 matching modulus at every finite L (no interchange of differentiation with L -> infinity is assumed). (9) In pair_superfluid, the Hamiltonian parameters (h, gamma, U_ad, alpha_-, omega_c, nu) are held fixed while varying beta in (0, T] or [1, B] and L >= 4 in both d = 2 and d = 3; across the cap family nu >= nu_0, h * nu stays fixed while the well center (nu - 1, nu - 1) shifts and the allowed upper bound on U_ad scales as nu^{-2}. Two-dimensional pair BKT order refers to algebraic bounds a(1 + R)^{-eta} <= G_2 <= (1 + R)^{-r}, diverging off-diagonal row sum with vanishing volume average, and positive common stiffness beta Upsilon_+ >= b > 133/100; transition locations, uniqueness, equality of exponents, universal stiffness jumps, and zero-frequency optical conductivity weights are outside scope."
+  },
+  "review": {
+    "status": "self-assessed",
+    "notes": "Verified on a Linux x86-64 host via scripts/verify.sh (a single clean build of all 613 buildable modules—Challenge, Solution, 63 QXY/ modules, and 548 Ohmic/ modules—with full local declaration, axiom, and interface audits covering 9,309 declarations in Solution and 500 model declarations plus 28 independent statements in Challenge) and scripts/compare.sh (isolated leanexport inside bubblewrap followed by Lake Comparator with both con-ron --jobs=2 --verified accepting 65,173 exported declarations and Lean's default kernel accepting the solution), plus PalomarSubmission static source and metadata checks. Every Lean module in the repository is transitively reachable from Solution.lean (with Challenge.lean, Axioms.lean, and scripts/Interface.lean outside the proof graph). These checks constitute a local self-assessment rather than independent peer review. See docs/Verification.md for full records."
+  },
+  "alignment": {
+    "targets": [
+      "Ohmic.Results.oscillator",
+      "Ohmic.Results.continuum",
+      "Ohmic.Results.oscillator_weight",
+      "Ohmic.Results.paths_criterion",
+      "Ohmic.Results.differential",
+      "Ohmic.Results.twisted_trace",
+      "Ohmic.Results.all_twists",
+      "Ohmic.Results.winding_response",
+      "Ohmic.Results.small_repulsion",
+      "Ohmic.Results.counterwinding",
+      "Ohmic.Results.matched",
+      "Ohmic.Results.thermal_binding",
+      "Ohmic.Results.boson_core",
+      "Ohmic.Results.hamiltonians",
+      "Ohmic.Results.signed_spectrum",
+      "Ohmic.Results.spectral_bounds",
+      "Ohmic.Results.two_particle",
+      "Ohmic.Results.pair_contact",
+      "Ohmic.Results.square_pairs",
+      "Ohmic.Results.laplace_moments",
+      "Ohmic.Results.finite_hopping",
+      "Ohmic.Results.certificates",
+      "Ohmic.Results.canonical",
+      "Ohmic.Results.quarter_filling",
+      "Ohmic.Results.balanced",
+      "Ohmic.Results.closed_canonical",
+      "Ohmic.Results.high_temperature",
+      "Ohmic.Results.pair_superfluid"
+    ]
+  }
+}

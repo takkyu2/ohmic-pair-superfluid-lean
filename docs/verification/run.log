@@ -1,0 +1,10 @@
+Release records: $PROJECT/.lake/audit/run-rs8t_nug
+/usr/bin/time -v -o $PROJECT/.lake/audit/run-rs8t_nug/verify.time scripts/verify.sh
+verify first sampled lean at 1.14 s
+{"step": "verify", "start_utc": "2026-12-27T14:37:06.608069+00:00", "exit_code": 0, "seconds": 350.29, "sampling_interval_s": 1, "samples": 318, "sampled_tree_peak_pss_KiB": 7324876, "sampled_tree_peak_rss_KiB": 8368216, "sampled_max_processes": {"lean": 4}, "first_seen_s": {"lean": 1.14}, "last_seen_s": {"lean": 349.77}}
+/usr/bin/time -v -o $PROJECT/.lake/audit/run-rs8t_nug/compare.time scripts/compare.sh
+compare first sampled leanexport at 1.0 s
+compare first sampled con-ron at 52.05 s
+compare first sampled leanchecker at 64.1 s
+{"step": "compare", "start_utc": "2026-12-27T14:42:56.896787+00:00", "exit_code": 0, "seconds": 144.56, "sampling_interval_s": 1, "samples": 142, "sampled_tree_peak_pss_KiB": 6459178, "sampled_tree_peak_rss_KiB": 7208224, "sampled_max_processes": {"leanexport": 1, "con-ron": 1, "leanchecker": 1}, "first_seen_s": {"leanexport": 1.0, "con-ron": 52.05, "leanchecker": 64.1}, "last_seen_s": {"leanexport": 30.01, "con-ron": 63.1, "leanchecker": 143.35}}
+Completed: $PROJECT/.lake/audit/run-rs8t_nug

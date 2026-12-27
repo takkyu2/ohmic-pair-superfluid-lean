@@ -1,0 +1,20 @@
+Export directory: $PROJECT/.lake/audit/export.WtvuBHB7
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Project size 2422126 bytes, 615 Lean files.
+Verified inputs and objects in verify-wusi22uz
+inputs-sha256      0d79799a838308eaa57e6a2bcf9a6886f34cf1897dd839963aafee3d16042852
+build-sha256       b4a90243b356e6646268d3f0c04a402fc87acea9b21c9a8f0af9058d8305764e
+Palomar metadata, license, dependency list and target list accepted.
+Export roots: Quot Quot.mk Quot.lift Quot.ind Ohmic.Results.oscillator Ohmic.Results.continuum Ohmic.Results.oscillator_weight Ohmic.Results.paths_criterion Ohmic.Results.differential Ohmic.Results.twisted_trace Ohmic.Results.all_twists Ohmic.Results.winding_response Ohmic.Results.small_repulsion Ohmic.Results.counterwinding Ohmic.Results.matched Ohmic.Results.thermal_binding Ohmic.Results.boson_core Ohmic.Results.hamiltonians Ohmic.Results.signed_spectrum Ohmic.Results.spectral_bounds Ohmic.Results.two_particle Ohmic.Results.pair_contact Ohmic.Results.square_pairs Ohmic.Results.laplace_moments Ohmic.Results.finite_hopping Ohmic.Results.certificates Ohmic.Results.canonical Ohmic.Results.quarter_filling Ohmic.Results.balanced Ohmic.Results.closed_canonical Ohmic.Results.high_temperature Ohmic.Results.pair_superfluid propext Classical.choice Quot.sound Nat.add Nat.sub Nat.mul Nat.pow Nat.gcd Nat.div Nat.mod Nat.beq Nat.ble Nat.land Nat.lor Nat.xor Nat.shiftLeft Nat.shiftRight String.ofList Char.ofNat List eagerReduce Nat String String.mk Char optParam autoParam semiOutParam outParam
+Challenge export 245882591 bytes, 9.9 seconds, sha256 4fb9d669dc22509deb9088439f541ca5b8ac772af1570f318ad91d937ad6f2a6
+Solution export 537959683 bytes, 20.5 seconds, sha256 fa30a99968bed994e3552925c4e62fb244955f7980343d61768fc10d433d8174
+con-ron sha256 ef7244959fe53aa85dfab5ce08ae0d53c3830f24258871620c8c10957287d5de
+Temporary comparator settings {"challenge_module": "Challenge", "solution_module": "Solution", "theorem_names": ["Ohmic.Results.oscillator", "Ohmic.Results.continuum", "Ohmic.Results.oscillator_weight", "Ohmic.Results.paths_criterion", "Ohmic.Results.differential", "Ohmic.Results.twisted_trace", "Ohmic.Results.all_twists", "Ohmic.Results.winding_response", "Ohmic.Results.small_repulsion", "Ohmic.Results.counterwinding", "Ohmic.Results.matched", "Ohmic.Results.thermal_binding", "Ohmic.Results.boson_core", "Ohmic.Results.hamiltonians", "Ohmic.Results.signed_spectrum", "Ohmic.Results.spectral_bounds", "Ohmic.Results.two_particle", "Ohmic.Results.pair_contact", "Ohmic.Results.square_pairs", "Ohmic.Results.laplace_moments", "Ohmic.Results.finite_hopping", "Ohmic.Results.certificates", "Ohmic.Results.canonical", "Ohmic.Results.quarter_filling", "Ohmic.Results.balanced", "Ohmic.Results.closed_canonical", "Ohmic.Results.high_temperature", "Ohmic.Results.pair_superfluid"], "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"], "external_kernels": {"con-ron": ["/opt/palomar/bin/con-ron", "--jobs=2", "--verified"]}}
+Running con-ron kernel on solution
+con-ron: accepted 65173 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+Challenge.export: OK
+Solution.export: OK

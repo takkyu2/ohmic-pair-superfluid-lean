@@ -1,0 +1,19 @@
+{
+  "step": "verify",
+  "start_utc": "2026-12-27T14:37:06.608069+00:00",
+  "exit_code": 0,
+  "seconds": 350.29,
+  "sampling_interval_s": 1,
+  "samples": 318,
+  "sampled_tree_peak_pss_KiB": 7324876,
+  "sampled_tree_peak_rss_KiB": 8368216,
+  "sampled_max_processes": {
+    "lean": 4
+  },
+  "first_seen_s": {
+    "lean": 1.14
+  },
+  "last_seen_s": {
+    "lean": 349.77
+  }
+}

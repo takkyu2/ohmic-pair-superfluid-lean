@@ -1,0 +1,723 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Project size 2422126 bytes, 615 Lean files.
+Lean files: 615. Verification inputs: 628.
+lean-sha256        d47d1da7f3a235727066072401516a8895df5abbaed017b6122ab94f1b5d774f
+inputs-sha256      0d79799a838308eaa57e6a2bcf9a6886f34cf1897dd839963aafee3d16042852
+Build directory: $PROJECT/.lake/verify-wusi22uz
+One build pass, at most 4 workers, one Lean thread each
+Building 613 modules, longest chain 222.
+Challenge.lean:704:8: warning: declaration uses `sorry`
+Challenge.lean:710:8: warning: declaration uses `sorry`
+Challenge.lean:716:8: warning: declaration uses `sorry`
+Challenge.lean:733:8: warning: declaration uses `sorry`
+Challenge.lean:742:8: warning: declaration uses `sorry`
+Challenge.lean:748:8: warning: declaration uses `sorry`
+Challenge.lean:755:8: warning: declaration uses `sorry`
+Challenge.lean:766:8: warning: declaration uses `sorry`
+Challenge.lean:782:8: warning: declaration uses `sorry`
+Challenge.lean:787:8: warning: declaration uses `sorry`
+Challenge.lean:806:8: warning: declaration uses `sorry`
+Challenge.lean:825:8: warning: declaration uses `sorry`
+Challenge.lean:838:8: warning: declaration uses `sorry`
+Challenge.lean:856:8: warning: declaration uses `sorry`
+Challenge.lean:865:8: warning: declaration uses `sorry`
+Challenge.lean:877:8: warning: declaration uses `sorry`
+Challenge.lean:885:8: warning: declaration uses `sorry`
+Challenge.lean:890:8: warning: declaration uses `sorry`
+Challenge.lean:897:8: warning: declaration uses `sorry`
+Challenge.lean:907:8: warning: declaration uses `sorry`
+Challenge.lean:919:8: warning: declaration uses `sorry`
+Challenge.lean:927:8: warning: declaration uses `sorry`
+Challenge.lean:934:8: warning: declaration uses `sorry`
+Challenge.lean:938:8: warning: declaration uses `sorry`
+Challenge.lean:944:8: warning: declaration uses `sorry`
+Challenge.lean:961:8: warning: declaration uses `sorry`
+Challenge.lean:982:8: warning: declaration uses `sorry`
+Challenge.lean:987:8: warning: declaration uses `sorry`
+[1/613] Built Challenge.lean
+[2/613] Built Ohmic/Bounded.lean
+[3/613] Built Ohmic/FormResolvent.lean
+[4/613] Built Ohmic/Scalars.lean
+[5/613] Built QXY/Model.lean
+[6/613] Built Ohmic/FormCoercive.lean
+[7/613] Built Ohmic/FormOperator.lean
+[8/613] Built Ohmic/Gaussian.lean
+[9/613] Built Ohmic/Packets.lean
+[10/613] Built QXY/Geometry.lean
+[11/613] Built QXY/GridMean.lean
+[12/613] Built Ohmic/FormGraph.lean
+[13/613] Built Ohmic/Positive.lean
+[14/613] Built Ohmic/Recognition.lean
+[15/613] Built QXY/Plane.lean
+[16/613] Built QXY/Release.lean
+[17/613] Built Ohmic/Cycle.lean
+[18/613] Built Ohmic/DetectAverage.lean
+[19/613] Built Ohmic/FormSpectrum.lean
+[20/613] Built Ohmic/Order.lean
+[21/613] Built Ohmic/Worldline.lean
+[22/613] Built QXY/RayScale.lean
+[23/613] Built QXY/SplitPhase.lean
+[24/613] Built Ohmic/Cloud.lean
+[25/613] Built Ohmic/Measurements.lean
+[26/613] Built Ohmic/TraceMarks.lean
+[27/613] Built QXY/Islands.lean
+[28/613] Built QXY/PhaseBalance.lean
+[29/613] Built QXY/Shortcut.lean
+[30/613] Built Ohmic/Band.lean
+[31/613] Built Ohmic/ChaosBasis.lean
+[32/613] Built Ohmic/March.lean
+[33/613] Built Ohmic/Rate.lean
+[34/613] Built QXY/Roads.lean
+[35/613] Built QXY/Soft.lean
+[36/613] Built Ohmic/ChaosAction.lean
+Try this:
+  [apply] ring_nf
+
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+[37/613] Built Ohmic/ChaosInner.lean
+[38/613] Built Ohmic/ChaosPower.lean
+[39/613] Built Ohmic/ChaosSample.lean
+[40/613] Built Ohmic/Heat.lean
+[41/613] Built Ohmic/Sample.lean
+[42/613] Built QXY/LogSpline.lean
+[43/613] Built QXY/Slope.lean
+[44/613] Built Ohmic/Arcs.lean
+[45/613] Built Ohmic/ChaosPackets.lean
+[46/613] Built Ohmic/ChaosPolar.lean
+[47/613] Built Ohmic/ChaosSum.lean
+[48/613] Built Ohmic/Flow.lean
+[49/613] Built Ohmic/Gap.lean
+[50/613] Built QXY/DifferenceLaw.lean
+[51/613] Built QXY/Wave.lean
+[52/613] Built Ohmic/ChaosExchange.lean
+[53/613] Built Ohmic/Radical.lean
+[54/613] Built Ohmic/Resolvent.lean
+[55/613] Built Ohmic/Step.lean
+[56/613] Built QXY/Broad.lean
+[57/613] Built QXY/Curl.lean
+[58/613] Built Ohmic/ChaosPicked.lean
+[59/613] Built Ohmic/ChaosSource.lean
+[60/613] Built Ohmic/FlowBounds.lean
+[61/613] Built Ohmic/Oscillator.lean
+[62/613] Built QXY/ClockKernel.lean
+[63/613] Built QXY/Pulse.lean
+[64/613] Built Ohmic/ChaosNorm.lean
+[65/613] Built Ohmic/HeatLimit.lean
+[66/613] Built Ohmic/LevelEvol.lean
+[67/613] Built Ohmic/Spectrum.lean
+[68/613] Built Ohmic/Split.lean
+[69/613] Built QXY/PhaseGame.lean
+[70/613] Built QXY/Wide.lean
+[71/613] Built Ohmic/Bath.lean
+[72/613] Built Ohmic/ChaosCode.lean
+[73/613] Built Ohmic/LevelSource.lean
+[74/613] Built Ohmic/Loss.lean
+[75/613] Built QXY/Certify.lean
+[76/613] Built QXY/Mean.lean
+[77/613] Built Ohmic/ChaosShuffle.lean
+[78/613] Built Ohmic/ChaosTests.lean
+[79/613] Built Ohmic/LevelLadder.lean
+[80/613] Built Ohmic/Model.lean
+[81/613] Built Ohmic/PowerLaw.lean
+[82/613] Built QXY/Begin.lean
+[83/613] Built QXY/RollMoment.lean
+[84/613] Built Ohmic/ChaosCoefficients.lean
+[85/613] Built Ohmic/Deficit.lean
+[86/613] Built Ohmic/Grid.lean
+[87/613] Built Ohmic/LevelEdge.lean
+[88/613] Built Ohmic/LevelVacuum.lean
+[89/613] Built Ohmic/Winding.lean
+[90/613] Built QXY/Price.lean
+[91/613] Built QXY/Stage.lean
+[92/613] Built QXY/Weights.lean
+[93/613] Built Ohmic/ChaosBand.lean
+[94/613] Built Ohmic/ChaosFixed.lean
+[95/613] Built Ohmic/Conservation.lean
+[96/613] Built Ohmic/Harmonic.lean
+[97/613] Built Ohmic/LevelEnergy.lean
+[98/613] Built Ohmic/LevelGrowth.lean
+[99/613] Built Ohmic/Moments.lean
+[100/613] Built Ohmic/WindMatrix.lean
+[101/613] Built QXY/Plates.lean
+[102/613] Built QXY/Push.lean
+[103/613] Built Ohmic/Bessel.lean
+[104/613] Built Ohmic/ChaosProduct.lean
+[105/613] Built Ohmic/Hole.lean
+[106/613] Built Ohmic/InverseMoment.lean
+[107/613] Built Ohmic/LevelContraction.lean
+[108/613] Built Ohmic/Local.lean
+[109/613] Built Ohmic/NonBinding.lean
+[110/613] Built Ohmic/WindPrincipal.lean
+[111/613] Built QXY/History.lean
+[112/613] Built Ohmic/ChaosMixed.lean
+[113/613] Built Ohmic/Common.lean
+[114/613] Built Ohmic/LevelUnique.lean
+[115/613] Built Ohmic/MomentDilation.lean
+[116/613] Built Ohmic/Network.lean
+[117/613] Built Ohmic/Series.lean
+[118/613] Built Ohmic/TraceStrict.lean
+[119/613] Built QXY/Ticket.lean
+[120/613] Built Ohmic/ChaosUnique.lean
+[121/613] Built Ohmic/Kinetic.lean
+[122/613] Built Ohmic/LevelSolution.lean
+[123/613] Built Ohmic/MatchedCommon.lean
+[124/613] Built Ohmic/MomentEnvelope.lean
+[125/613] Built Ohmic/Reach.lean
+[126/613] Built Ohmic/ReverseLine.lean
+[127/613] Built Ohmic/Twin.lean
+[128/613] Built Ohmic/WindSeries.lean
+[129/613] Built QXY/Conditional.lean
+[130/613] Built Ohmic/Channel.lean
+[131/613] Built Ohmic/ChaosCore.lean
+[132/613] Built Ohmic/Ginibre.lean
+[133/613] Built Ohmic/Iterates.lean
+[134/613] Built Ohmic/LevelBinomial.lean
+[135/613] Built Ohmic/MomentLimit.lean
+[136/613] Built Ohmic/ReverseClock.lean
+[137/613] Built Ohmic/ReverseMix.lean
+[138/613] Built Ohmic/RouteSteps.lean
+[139/613] Built Ohmic/Translate.lean
+[140/613] Built QXY/Bundle.lean
+[141/613] Built Ohmic/Estimate.lean
+[142/613] Built Ohmic/Fourier.lean
+[143/613] Built Ohmic/LevelSeries.lean
+[144/613] Built Ohmic/Return.lean
+[145/613] Built Ohmic/ReverseGram.lean
+[146/613] Built Ohmic/RouteOrder.lean
+[147/613] Built Ohmic/Spin.lean
+[148/613] Built QXY/Sparse.lean
+[149/613] Built Ohmic/LevelElements.lean
+[150/613] Built Ohmic/LevelTriangle.lean
+[151/613] Built Ohmic/Lower.lean
+[152/613] Built Ohmic/Mesh.lean
+[153/613] Built Ohmic/SpinKinetic.lean
+[154/613] Built Ohmic/Trial.lean
+[155/613] Built Ohmic/WindTwist.lean
+[156/613] Built QXY/Survival.lean
+[157/613] Built Ohmic/Effective.lean
+[158/613] Built Ohmic/Kernel.lean
+[159/613] Built Ohmic/LevelBalance.lean
+[160/613] Built Ohmic/LevelSplit.lean
+[161/613] Built Ohmic/WindTwistCS.lean
+[162/613] Built QXY/Constraint.lean
+[163/613] Built Ohmic/Chain.lean
+[164/613] Built Ohmic/Dressed.lean
+[165/613] Built Ohmic/LevelCost.lean
+[166/613] Built Ohmic/LevelSafe.lean
+[167/613] Built Ohmic/LowerError.lean
+[168/613] Built Ohmic/WindMixed.lean
+[169/613] Built QXY/Channels.lean
+[170/613] Built QXY/Dual.lean
+[171/613] Built Ohmic/LevelAction.lean
+[172/613] Built Ohmic/LevelMatrix.lean
+[173/613] Built Ohmic/Twist.lean
+[174/613] Built Ohmic/Upper.lean
+[175/613] Built Ohmic/WindDrag.lean
+[176/613] Built QXY/PatchGrid.lean
+[177/613] Built Ohmic/LevelTrace.lean
+[178/613] Built Ohmic/Odds.lean
+[179/613] Built Ohmic/SliceAssign.lean
+[180/613] Built Ohmic/Transfer.lean
+[181/613] Built Ohmic/UpperError.lean
+[182/613] Built Ohmic/WindPersist.lean
+[183/613] Built QXY/Locked.lean
+[184/613] Built QXY/Primitive.lean
+[185/613] Built QXY/TargetShift.lean
+[186/613] Built Ohmic/LevelMix.lean
+[187/613] Built Ohmic/Nodes.lean
+[188/613] Built Ohmic/Probe.lean
+[189/613] Built Ohmic/RecoverMean.lean
+[190/613] Built Ohmic/SliceCount.lean
+[191/613] Built Ohmic/Uniform.lean
+[192/613] Built QXY/UnitGame.lean
+[193/613] Built Ohmic/Dilution.lean
+[194/613] Built Ohmic/Growth.lean
+[195/613] Built Ohmic/Integer.lean
+[196/613] Built Ohmic/LevelBath.lean
+[197/613] Built Ohmic/SliceMatrix.lean
+[198/613] Built QXY/Pegs.lean
+[199/613] Built Ohmic/Lattice.lean
+[200/613] Built Ohmic/RegionSplit.lean
+[201/613] Built Ohmic/Sharp.lean
+[202/613] Built Ohmic/SliceAppend.lean
+[203/613] Built Ohmic/SliceHermitian.lean
+[204/613] Built Ohmic/Thin.lean
+[205/613] Built QXY/Basin.lean
+[206/613] Built Ohmic/ArrayCore.lean
+[207/613] Built Ohmic/KernelSpace.lean
+[208/613] Built Ohmic/MinSectors.lean
+[209/613] Built Ohmic/Pair.lean
+[210/613] Built Ohmic/Ports.lean
+[211/613] Built Ohmic/SliceLower.lean
+[212/613] Built Ohmic/SpinPair.lean
+[213/613] Built QXY/NextDisk.lean
+[214/613] Built Ohmic/Binding.lean
+[215/613] Built Ohmic/Compare.lean
+[216/613] Built Ohmic/Domination.lean
+[217/613] Built Ohmic/KernelInclusion.lean
+[218/613] Built Ohmic/MirrorWords.lean
+[219/613] Built Ohmic/ReflectFlow.lean
+[220/613] Built Ohmic/SpinForm.lean
+[221/613] Built Ohmic/SpinParity.lean
+[222/613] Built Ohmic/SpinShift.lean
+[223/613] Built QXY/Flatten.lean
+[224/613] Built Ohmic/Boundary.lean
+[225/613] Built Ohmic/FormSpace.lean
+[226/613] Built Ohmic/HeatApprox.lean
+[227/613] Built Ohmic/MirrorField.lean
+[228/613] Built Ohmic/MirrorProduct.lean
+[229/613] Built Ohmic/Products.lean
+[230/613] Built Ohmic/ReflectDiag.lean
+[231/613] Built Ohmic/Square.lean
+[232/613] Built Ohmic/SystemForm.lean
+[233/613] Built QXY/Trim.lean
+[234/613] Built Ohmic/Balance.lean
+[235/613] Built Ohmic/Contact.lean
+[236/613] Built Ohmic/Excess.lean
+[237/613] Built Ohmic/FormClosable.lean
+[238/613] Built Ohmic/MirrorKernel.lean
+[239/613] Built Ohmic/MirrorSquare.lean
+[240/613] Built Ohmic/ModeCompact.lean
+[241/613] Built Ohmic/ReflectJump.lean
+[242/613] Built Ohmic/Spatial.lean
+[243/613] Built QXY/DiskCost.lean
+[244/613] Built Ohmic/Approximately.lean
+[245/613] Built Ohmic/FormContact.lean
+[246/613] Built Ohmic/HardCore.lean
+[247/613] Built Ohmic/MirrorCross.lean
+[248/613] Built Ohmic/MirrorLower.lean
+[249/613] Built Ohmic/ModeLowest.lean
+[250/613] Built Ohmic/ReflectBounds.lean
+[251/613] Built QXY/Reserve.lean
+[252/613] Built Ohmic/FormData.lean
+[253/613] Built Ohmic/HardRows.lean
+[254/613] Built Ohmic/ReflectRate.lean
+[255/613] Built QXY/Earned.lean
+[256/613] Built Ohmic/FormHamiltonian.lean
+[257/613] Built Ohmic/FormSupport.lean
+[258/613] Built Ohmic/FormWindow.lean
+[259/613] Built Ohmic/HardNeutral.lean
+[260/613] Built Ohmic/SpinBounds.lean
+[261/613] Built QXY/ExpectedCost.lean
+[262/613] Built Ohmic/BindingSlope.lean
+[263/613] Built Ohmic/FormTilt.lean
+[264/613] Built Ohmic/HardPieces.lean
+[265/613] Built QXY/PositiveGain.lean
+[266/613] Built Ohmic/FormPair.lean
+[267/613] Built Ohmic/HardLocal.lean
+[268/613] Built QXY/Coordinate.lean
+[269/613] Built Ohmic/HardFactor.lean
+[270/613] Built QXY/Fan.lean
+[271/613] Built Ohmic/HardSectors.lean
+[272/613] Built QXY/LongRow.lean
+[273/613] Built Ohmic/HardReservoir.lean
+[274/613] Built QXY/CurrentSym.lean
+[275/613] Built Ohmic/HardAdd.lean
+[276/613] Built QXY/SourcePath.lean
+[277/613] Built QXY/UnitFlux.lean
+[278/613] Built Ohmic/HardBlocks.lean
+[279/613] Built QXY/OpenChannels.lean
+[280/613] Built Ohmic/HardScale.lean
+[281/613] Built QXY/ChannelSource.lean
+[282/613] Built Ohmic/HardDelete.lean
+[283/613] Built Ohmic/Planar.lean
+[284/613] Built Ohmic/GridCurrent.lean
+[285/613] Built Ohmic/HardMean.lean
+[286/613] Built Ohmic/HardCover.lean
+[287/613] Built Ohmic/Selection.lean
+[288/613] Built Ohmic/CutCurrent.lean
+[289/613] Built Ohmic/HardTiles.lean
+[290/613] Built Ohmic/HardTranslations.lean
+[291/613] Built Ohmic/Scale.lean
+[292/613] Built Ohmic/Block.lean
+[293/613] Built Ohmic/Distance.lean
+[294/613] Built Ohmic/HardUniform.lean
+[295/613] Built Ohmic/Polymer.lean
+[296/613] Built Ohmic/Readout.lean
+[297/613] Built Ohmic/HardPaired.lean
+[298/613] Built Ohmic/Insertion.lean
+[299/613] Built Ohmic/RealSum.lean
+[300/613] Built Ohmic/HardFlat.lean
+[301/613] Built Ohmic/Resample.lean
+[302/613] Built Ohmic/Slab.lean
+[303/613] Built Ohmic/HardQuarter.lean
+[304/613] Built Ohmic/Pairing.lean
+[305/613] Built Ohmic/PlaneDiff.lean
+[306/613] Built Ohmic/Contract.lean
+[307/613] Built Ohmic/HardBond.lean
+[308/613] Built Ohmic/LayerWalk.lean
+[309/613] Built Ohmic/Cube.lean
+[310/613] Built Ohmic/HardTurn.lean
+[311/613] Built Ohmic/Independent.lean
+[312/613] Built Ohmic/PatchMean.lean
+[313/613] Built Ohmic/Activity.lean
+[314/613] Built Ohmic/Boxes.lean
+[315/613] Built Ohmic/Condition.lean
+[316/613] Built Ohmic/HardResponse.lean
+[317/613] Built Ohmic/HardDamp.lean
+[318/613] Built Ohmic/Packing.lean
+[319/613] Built Ohmic/Shield.lean
+[320/613] Built Ohmic/Subdivide.lean
+[321/613] Built Ohmic/Dyadic.lean
+[322/613] Built Ohmic/HardGain.lean
+[323/613] Built Ohmic/Regroup.lean
+[324/613] Built Ohmic/Ticks.lean
+[325/613] Built Ohmic/CubicOrder.lean
+[326/613] Built Ohmic/HardOptimal.lean
+[327/613] Built Ohmic/Joint.lean
+[328/613] Built Ohmic/Visit.lean
+[329/613] Built Ohmic/Dressing.lean
+[330/613] Built Ohmic/Endpoints.lean
+[331/613] Built Ohmic/HardMatching.lean
+[332/613] Built Ohmic/HardParity.lean
+[333/613] Built Ohmic/High.lean
+[334/613] Built Ohmic/Splitting.lean
+[335/613] Built Ohmic/Arrows.lean
+[336/613] Built Ohmic/HardSignSwap.lean
+[337/613] Built Ohmic/Star.lean
+[338/613] Built Ohmic/Driven.lean
+[339/613] Built Ohmic/HardSigning.lean
+[340/613] Built Ohmic/Simultaneous.lean
+[341/613] Built Ohmic/Crowd.lean
+[342/613] Built Ohmic/Frame.lean
+[343/613] Built Ohmic/HardDuplicate.lean
+[344/613] Built Ohmic/HardPush.lean
+[345/613] Built Ohmic/Radial.lean
+[346/613] Built Ohmic/Elastic.lean
+[347/613] Built Ohmic/HardMixed.lean
+[348/613] Built Ohmic/Excursion.lean
+[349/613] Built Ohmic/HardTrial.lean
+[350/613] Built Ohmic/HardBonus.lean
+[351/613] Built Ohmic/Pinning.lean
+[352/613] Built Ohmic/HardTotal.lean
+[353/613] Built Ohmic/Intervals.lean
+[354/613] Built Ohmic/HardSaturation.lean
+[355/613] Built Ohmic/Period.lean
+[356/613] Built Ohmic/HardParticle.lean
+[357/613] Built Ohmic/Register.lean
+[358/613] Built Ohmic/HardDilute.lean
+[359/613] Built Ohmic/Region.lean
+[360/613] Built Ohmic/HardSeparate.lean
+[361/613] Built Ohmic/Window.lean
+[362/613] Built Ohmic/HardRepel.lean
+[363/613] Built Ohmic/Thermostat.lean
+[364/613] Built Ohmic/Doublet.lean
+[365/613] Built Ohmic/FormHard.lean
+[366/613] Built Ohmic/Stroke.lean
+[367/613] Built Ohmic/Typical.lean
+[368/613] Built Ohmic/Calibrate.lean
+[369/613] Built Ohmic/Script.lean
+[370/613] Built Ohmic/Delay.lean
+[371/613] Built Ohmic/Scatter.lean
+[372/613] Built Ohmic/PulseChar.lean
+[373/613] Built Ohmic/Scalar.lean
+[374/613] Built Ohmic/TriangleSum.lean
+[375/613] Built Ohmic/Funds.lean
+[376/613] Built Ohmic/Shade.lean
+[377/613] Built Ohmic/Allowance.lean
+[378/613] Built Ohmic/Device.lean
+[379/613] Built Ohmic/Calor.lean
+[380/613] Built Ohmic/Labels.lean
+[381/613] Built Ohmic/Coefficient.lean
+[382/613] Built Ohmic/Exchange.lean
+[383/613] Built Ohmic/Bernoulli.lean
+[384/613] Built Ohmic/Substrate.lean
+[385/613] Built Ohmic/Overlay.lean
+[386/613] Built Ohmic/PulseLower.lean
+[387/613] Built Ohmic/Offer.lean
+[388/613] Built Ohmic/Pressure.lean
+[389/613] Built Ohmic/Chronology.lean
+[390/613] Built Ohmic/Paint.lean
+[391/613] Built Ohmic/Itinerary.lean
+[392/613] Built Ohmic/Peel.lean
+[393/613] Built Ohmic/Sieve.lean
+[394/613] Built Ohmic/Zones.lean
+[395/613] Built Ohmic/Coin.lean
+[396/613] Built Ohmic/Pacing.lean
+[397/613] Built Ohmic/Bridge.lean
+[398/613] Built Ohmic/Straddle.lean
+[399/613] Built Ohmic/Ceiling.lean
+[400/613] Built Ohmic/Timetable.lean
+[401/613] Built Ohmic/Fare.lean
+[402/613] Built Ohmic/Tails.lean
+[403/613] Built Ohmic/Residues.lean
+[404/613] Built Ohmic/Supply.lean
+[405/613] Built Ohmic/Recipe.lean
+[406/613] Built Ohmic/Response.lean
+[407/613] Built Ohmic/Backward.lean
+[408/613] Built Ohmic/Floor.lean
+[409/613] Built Ohmic/MirrorTime.lean
+[410/613] Built Ohmic/Discrepancy.lean
+[411/613] Built Ohmic/Shuffle.lean
+[412/613] Built Ohmic/Hidden.lean
+[413/613] Built Ohmic/Marginal.lean
+[414/613] Built Ohmic/UniformShadow.lean
+[415/613] Built Ohmic/DualRead.lean
+[416/613] Built Ohmic/Machine.lean
+[417/613] Built Ohmic/Height.lean
+[418/613] Built Ohmic/Slope.lean
+[419/613] Built Ohmic/WellSum.lean
+[420/613] Built Ohmic/Well.lean
+[421/613] Built Ohmic/Filling.lean
+[422/613] Built Ohmic/Cover.lean
+[423/613] Built Ohmic/Bose.lean
+[424/613] Built Ohmic/Diagonal.lean
+[425/613] Built Ohmic/BoseBand.lean
+[426/613] Built Ohmic/WellBounds.lean
+[427/613] Built Ohmic/LocalBose.lean
+[428/613] Built Ohmic/BoseUpper.lean
+[429/613] Built Ohmic/WellWindow.lean
+[430/613] Built Ohmic/BoseLower.lean
+[431/613] Built Ohmic/WellScaled.lean
+[432/613] Built Ohmic/Tariff.lean
+[433/613] Built Ohmic/Sandwich.lean
+[434/613] Built Ohmic/Matter.lean
+[435/613] Built Ohmic/Scheme.lean
+[436/613] Built Ohmic/Stretch.lean
+[437/613] Built Ohmic/Rates.lean
+[438/613] Built Ohmic/Coarse.lean
+[439/613] Built Ohmic/Choices.lean
+[440/613] Built Ohmic/HeatParameters.lean
+[441/613] Built Ohmic/Positions.lean
+[442/613] Built Ohmic/Enumerate.lean
+[443/613] Built Ohmic/HeatScheme.lean
+[444/613] Built Ohmic/PoissonSum.lean
+[445/613] Built Ohmic/Quantize.lean
+[446/613] Built Ohmic/UniformCube.lean
+[447/613] Built Ohmic/NoTies.lean
+[448/613] Built Ohmic/Allocation.lean
+[449/613] Built Ohmic/TagsOrder.lean
+[450/613] Built Ohmic/Sampling.lean
+[451/613] Built Ohmic/SliceAllocate.lean
+[452/613] Built Ohmic/MirrorAverage.lean
+[453/613] Built Ohmic/Quadrature.lean
+[454/613] Built Ohmic/SlicePower.lean
+[455/613] Built Ohmic/MirrorFixed.lean
+[456/613] Built Ohmic/MirrorMarker.lean
+[457/613] Built Ohmic/Prefixes.lean
+[458/613] Built Ohmic/SliceTape.lean
+[459/613] Built Ohmic/EventCurrent.lean
+[460/613] Built Ohmic/MirrorContinuum.lean
+[461/613] Built Ohmic/MirrorHermitian.lean
+[462/613] Built Ohmic/SliceAction.lean
+[463/613] Built Ohmic/MirrorTapes.lean
+[464/613] Built Ohmic/Occupation.lean
+[465/613] Built Ohmic/SliceEnergy.lean
+[466/613] Built Ohmic/Elements.lean
+[467/613] Built Ohmic/MirrorExpand.lean
+[468/613] Built Ohmic/SliceBound.lean
+[469/613] Built Ohmic/StartLabel.lean
+[470/613] Built Ohmic/MirrorCost.lean
+[471/613] Built Ohmic/Retarded.lean
+[472/613] Built Ohmic/SliceTerm.lean
+[473/613] Built Ohmic/MirrorCeiling.lean
+[474/613] Built Ohmic/SliceSeries.lean
+[475/613] Built Ohmic/TraceSite.lean
+[476/613] Built Ohmic/BoseTrace.lean
+[477/613] Built Ohmic/MirrorReport.lean
+[478/613] Built Ohmic/SliceTrace.lean
+[479/613] Built Ohmic/ThermalSite.lean
+[480/613] Built Ohmic/BoseMix.lean
+[481/613] Built Ohmic/EventMass.lean
+[482/613] Built Ohmic/MirrorAmplitude.lean
+[483/613] Built Ohmic/MirrorCovariance.lean
+[484/613] Built Ohmic/MirrorRegular.lean
+[485/613] Built Ohmic/MirrorScan.lean
+[486/613] Built Ohmic/SliceFill.lean
+[487/613] Built Ohmic/BoseAction.lean
+[488/613] Built Ohmic/Gas.lean
+[489/613] Built Ohmic/HeatMix.lean
+[490/613] Built Ohmic/LevelWorld.lean
+[491/613] Built Ohmic/MirrorInfluence.lean
+[492/613] Built Ohmic/MirrorPairScan.lean
+[493/613] Built Ohmic/RouteFill.lean
+[494/613] Built Ohmic/WindPositive.lean
+[495/613] Built Ohmic/BoseMass.lean
+[496/613] Built Ohmic/MirrorDiagonal.lean
+[497/613] Built Ohmic/Observables.lean
+[498/613] Built Ohmic/RouteBounce.lean
+[499/613] Built Ohmic/WindCounter.lean
+[500/613] Built Ohmic/Continuum.lean
+[501/613] Built Ohmic/MirrorValue.lean
+[502/613] Built Ohmic/IdleGas.lean
+[503/613] Built Ohmic/MirrorDominated.lean
+[504/613] Built Ohmic/BoseSector.lean
+[505/613] Built Ohmic/MirrorTrace.lean
+[506/613] Built Ohmic/Parity.lean
+[507/613] Built Ohmic/Characteristic.lean
+[508/613] Built Ohmic/WindAngles.lean
+[509/613] Built Ohmic/AngleLimit.lean
+[510/613] Built Ohmic/WindFree.lean
+[511/613] Built Ohmic/MatchedTrace.lean
+[512/613] Built Ohmic/Species.lean
+[513/613] Built Ohmic/LiftPair.lean
+[514/613] Built Ohmic/MatchedBounds.lean
+[515/613] Built Ohmic/LiftCut.lean
+[516/613] Built Ohmic/Orientation.lean
+[517/613] Built Ohmic/Flatness.lean
+[518/613] Built Ohmic/Axes.lean
+[519/613] Built Ohmic/PairOrder.lean
+[520/613] Built Ohmic/BadWalk.lean
+[521/613] Built Ohmic/BoseCorrelation.lean
+[522/613] Built Ohmic/Barrier.lean
+[523/613] Built Ohmic/HotBase.lean
+[524/613] Built Ohmic/BoundaryFlow.lean
+[525/613] Built Ohmic/HotActivity.lean
+[526/613] Built Ohmic/HotIdle.lean
+[527/613] Built Ohmic/HotRate.lean
+[528/613] Built Ohmic/ChargedPath.lean
+[529/613] Built Ohmic/HotCost.lean
+[530/613] Built Ohmic/HotSum.lean
+[531/613] Built Ohmic/HotCompare.lean
+[532/613] Built Ohmic/HotStart.lean
+[533/613] Built Ohmic/Posterior.lean
+[534/613] Built Ohmic/HotLocal.lean
+[535/613] Built Ohmic/HotRaise.lean
+[536/613] Built Ohmic/OddsBound.lean
+[537/613] Built Ohmic/HotWalk.lean
+[538/613] Built Ohmic/Protection.lean
+[539/613] Built Ohmic/HotForce.lean
+[540/613] Built Ohmic/Necessary.lean
+[541/613] Built Ohmic/Escape.lean
+[542/613] Built Ohmic/HotClock.lean
+[543/613] Built Ohmic/HotExtra.lean
+[544/613] Built Ohmic/SeamPosition.lean
+[545/613] Built Ohmic/Rare.lean
+[546/613] Built Ohmic/ComplexRatio.lean
+[547/613] Built Ohmic/Normalize.lean
+[548/613] Built Ohmic/Guard.lean
+[549/613] Built Ohmic/TiltSize.lean
+[550/613] Built Ohmic/Reserve.lean
+[551/613] Built Ohmic/ProtectMass.lean
+[552/613] Built Ohmic/Generator.lean
+[553/613] Built Ohmic/AnalyticWindow.lean
+[554/613] Built Ohmic/EvenDisk.lean
+[555/613] Built Ohmic/Quotient.lean
+[556/613] Built Ohmic/SquareCost.lean
+[557/613] Built Ohmic/Exponential.lean
+[558/613] Built Ohmic/TiltBound.lean
+[559/613] Built Ohmic/Shells.lean
+[560/613] Built Ohmic/Profile2.lean
+[561/613] Built Ohmic/Gauge.lean
+[562/613] Built Ohmic/Power2.lean
+[563/613] Built Ohmic/HeatBudget.lean
+[564/613] Built Ohmic/PlanarPair.lean
+[565/613] Built Ohmic/Averages.lean
+[566/613] Built Ohmic/SeamWork.lean
+[567/613] Built Ohmic/HotChannel.lean
+[568/613] Built Ohmic/Laplace.lean
+[569/613] Built Ohmic/HotSeam.lean
+[570/613] Built Ohmic/HotSource.lean
+[571/613] Built Ohmic/MomentTail.lean
+[572/613] Built Ohmic/Helicity.lean
+[573/613] Built Ohmic/HotDecay.lean
+[574/613] Built Ohmic/HotSquare.lean
+[575/613] Built Ohmic/HotEvent.lean
+[576/613] Built Ohmic/HotTail.lean
+[577/613] Built Ohmic/Stiff.lean
+[578/613] Built Ohmic/Counterflow.lean
+[579/613] Built Ohmic/HotVariance.lean
+[580/613] Built Ohmic/Retain.lean
+[581/613] Built Ohmic/Chord.lean
+[582/613] Built Ohmic/ChordLimit.lean
+[583/613] Built Ohmic/MeshLoss.lean
+[584/613] Built Ohmic/PointLimit.lean
+[585/613] Built Ohmic/MomentCompare.lean
+[586/613] Built Ohmic/Stack.lean
+[587/613] Built Ohmic/CappedLoss.lean
+[588/613] Built Ohmic/SheetPrice.lean
+[589/613] Built Ohmic/StackBound.lean
+[590/613] Built Ohmic/Planes.lean
+[591/613] Built Ohmic/Twice.lean
+[592/613] Built Ohmic/FreeTwist.lean
+[593/613] Built Ohmic/Peierls.lean
+[594/613] Built Ohmic/BoseWinding.lean
+[595/613] Built Ohmic/VaryCost.lean
+[596/613] Built Ohmic/SpatialMean.lean
+[597/613] Built Ohmic/OrderLaws.lean
+[598/613] Built Ohmic/BoseLaw.lean
+[599/613] Built Ohmic/Superfluid.lean
+[600/613] Built Ohmic/BosePhase.lean
+[601/613] Built Ohmic/HotLimit.lean
+[602/613] Built Ohmic/HotRows.lean
+[603/613] Built Ohmic/Temperature.lean
+[604/613] Built Ohmic/FixedHamiltonian.lean
+[605/613] Built Ohmic/HotDisorder.lean
+[606/613] Built Ohmic/CapTrace.lean
+[607/613] Built Ohmic/CapWindow.lean
+[608/613] Built Ohmic/CapPhase.lean
+[609/613] Built Ohmic/PlaneRow.lean
+[610/613] Built Ohmic/PlaneDiverge.lean
+[611/613] Built Ohmic/CapHopping.lean
+[612/613] Built Ohmic/HotTemperature.lean
+[613/613] Built Solution.lean
+'Ohmic.Results.oscillator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ohmic.Results.continuum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ohmic.Results.oscillator_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ohmic.Results.paths_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ohmic.Results.differential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ohmic.Results.twisted_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ohmic.Results.all_twists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ohmic.Results.winding_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ohmic.Results.small_repulsion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ohmic.Results.counterwinding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ohmic.Results.matched' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ohmic.Results.thermal_binding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ohmic.Results.boson_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ohmic.Results.hamiltonians' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ohmic.Results.signed_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ohmic.Results.spectral_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ohmic.Results.two_particle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ohmic.Results.pair_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ohmic.Results.square_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ohmic.Results.laplace_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ohmic.Results.finite_hopping' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ohmic.Results.certificates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ohmic.Results.canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ohmic.Results.quarter_filling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ohmic.Results.balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ohmic.Results.closed_canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ohmic.Results.high_temperature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ohmic.Results.pair_superfluid' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axiom reports for 28 public theorems.
+Checked module inventory for all 612 solution modules.
+Matched the types and definition bodies of all 528 Challenge declarations.
+Solution implementation details for 6 recursive definitions and 0 enumeration types.
+Solution checked all 9309 kernel declarations, including 7003 theorems and 2064 definitions.
+Exact theorem type checked for Ohmic.Results.oscillator.
+Exact theorem type checked for Ohmic.Results.continuum.
+Exact theorem type checked for Ohmic.Results.oscillator_weight.
+Exact theorem type checked for Ohmic.Results.paths_criterion.
+Exact theorem type checked for Ohmic.Results.differential.
+Exact theorem type checked for Ohmic.Results.twisted_trace.
+Exact theorem type checked for Ohmic.Results.all_twists.
+Exact theorem type checked for Ohmic.Results.winding_response.
+Exact theorem type checked for Ohmic.Results.small_repulsion.
+Exact theorem type checked for Ohmic.Results.counterwinding.
+Exact theorem type checked for Ohmic.Results.matched.
+Exact theorem type checked for Ohmic.Results.thermal_binding.
+Exact theorem type checked for Ohmic.Results.boson_core.
+Exact theorem type checked for Ohmic.Results.hamiltonians.
+Exact theorem type checked for Ohmic.Results.signed_spectrum.
+Exact theorem type checked for Ohmic.Results.spectral_bounds.
+Exact theorem type checked for Ohmic.Results.two_particle.
+Exact theorem type checked for Ohmic.Results.pair_contact.
+Exact theorem type checked for Ohmic.Results.square_pairs.
+Exact theorem type checked for Ohmic.Results.laplace_moments.
+Exact theorem type checked for Ohmic.Results.finite_hopping.
+Exact theorem type checked for Ohmic.Results.certificates.
+Exact theorem type checked for Ohmic.Results.canonical.
+Exact theorem type checked for Ohmic.Results.quarter_filling.
+Exact theorem type checked for Ohmic.Results.balanced.
+Exact theorem type checked for Ohmic.Results.closed_canonical.
+Exact theorem type checked for Ohmic.Results.high_temperature.
+Exact theorem type checked for Ohmic.Results.pair_superfluid.
+Challenge model implementation details for 0 recursive definitions and 0 enumeration types.
+Challenge model checked all 500 kernel declarations, including 86 theorems and 381 definitions.
+28 independent statement placeholders, outside the solution.
+Local interface diagnostic only. No export or kernel replay.
+comparator.json declarations and dependencies match for 28 targets
+build-sha256       b4a90243b356e6646268d3f0c04a402fc87acea9b21c9a8f0af9058d8305764e
+All local Lean checks passed in 350.2 seconds.

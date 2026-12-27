@@ -1,0 +1,5 @@
+Palomar source inspection {"files_checked": 617, "maximum_lines": 10000, "module_required": true, "schema_version": 1}
+Physical lines 57308
+Challenge.lean imports ['Mathlib']
+Parsed headers 617 distinct imported modules 677
+All source and module checks passed.

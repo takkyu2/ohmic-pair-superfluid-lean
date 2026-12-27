@@ -1,0 +1,39 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Ohmic.Results.oscillator",
+    "Ohmic.Results.continuum",
+    "Ohmic.Results.oscillator_weight",
+    "Ohmic.Results.paths_criterion",
+    "Ohmic.Results.differential",
+    "Ohmic.Results.twisted_trace",
+    "Ohmic.Results.all_twists",
+    "Ohmic.Results.winding_response",
+    "Ohmic.Results.small_repulsion",
+    "Ohmic.Results.counterwinding",
+    "Ohmic.Results.matched",
+    "Ohmic.Results.thermal_binding",
+    "Ohmic.Results.boson_core",
+    "Ohmic.Results.hamiltonians",
+    "Ohmic.Results.signed_spectrum",
+    "Ohmic.Results.spectral_bounds",
+    "Ohmic.Results.two_particle",
+    "Ohmic.Results.pair_contact",
+    "Ohmic.Results.square_pairs",
+    "Ohmic.Results.laplace_moments",
+    "Ohmic.Results.finite_hopping",
+    "Ohmic.Results.certificates",
+    "Ohmic.Results.canonical",
+    "Ohmic.Results.quarter_filling",
+    "Ohmic.Results.balanced",
+    "Ohmic.Results.closed_canonical",
+    "Ohmic.Results.high_temperature",
+    "Ohmic.Results.pair_superfluid"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "step": "compare",
+  "start_utc": "2026-12-27T14:42:56.896787+00:00",
+  "exit_code": 0,
+  "seconds": 144.56,
+  "sampling_interval_s": 1,
+  "samples": 142,
+  "sampled_tree_peak_pss_KiB": 6459178,
+  "sampled_tree_peak_rss_KiB": 7208224,
+  "sampled_max_processes": {
+    "leanexport": 1,
+    "con-ron": 1,
+    "leanchecker": 1
+  },
+  "first_seen_s": {
+    "leanexport": 1.0,
+    "con-ron": 52.05,
+    "leanchecker": 64.1
+  },
+  "last_seen_s": {
+    "leanexport": 30.01,
+    "con-ron": 63.1,
+    "leanchecker": 143.35
+  }
+}
